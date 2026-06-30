@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+    <title>H-H-M-F Booking Order</title>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="CSS/Bookingorder.css">
+    <script src="https://kit.fontawesome.com/250e61bad6.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="Pictures/logo.png" width="30" height="30" style=" border-radius: 43px">
+
+<body class="Background">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js"
+        integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"
+        integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13"
+        crossorigin="anonymous"></script>
+    <script>
+        function myfunction() {
+            alert("Are You Sure?");
+        }
+    </script>
+
+    <nav class="navbar navbar-expand-lg navbar-light  bg-rgb(41, 0, 70);">
+        <div class="container-fluid background">
+            <img src="Pictures/logo.png" width="50px" height="45px" alt="logo" id="logo">
+            <a class="navbar-brand back" href="#" id='name'>HHMF</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02"
+                aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse background" id="navbarTogglerDemo02">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" id='a' aria-current="page" href="Index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id='b' href="Projects.html">Project</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id='c' href="About.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id='d' href="Contact.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id='e' href="Bookingorder.html">Booking Order</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id='f' href="Budgetcalculations.html">Budget Calculation</a>
+                    </li>
+
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit" id='search'>Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    <!---Slider-->
+
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="Pictures/26.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5><b>Welcome To H-H-M-F</b></h5>
+                    <p><b>Hospitality is simply an opportunity to show love and care.</b></p>
+                    <button class=" btn btn-outline-success" id="btn1" data-bs-toggle="modal"
+                        data-bs-target="#signupModal">
+                        Sign-Up</button>
+                    <button class=" btn btn-outline-primary" id="btn1" data-bs-toggle="modal"
+                        data-bs-target="#loginModal">
+                        Log-In</button>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="Pictures/16.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5> <b> Welcome To H-H-M-F</b></h5>
+                    <p> <b> Hospitality is simply an opportunity to show love and care. </b> </p>
+                    <button class=" btn btn-outline-success" id="btn1" data-bs-toggle="modal"
+                        data-bs-target="#signupModal">
+                        Sign-Up</button>
+                    <button class=" btn btn-outline-primary" id="btn1" data-bs-toggle="modal"
+                        data-bs-target="#loginModal">
+                        Log-In</button>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="Pictures/27.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5><b>Welcome To H-H-M-F</b></h5>
+                    <p><b>Hospitality is simply an opportunity to show love and care.</b></p>
+                    <button class=" btn btn-outline-success" id="btn1" data-bs-toggle="modal"
+                        data-bs-target="#signupModal">
+                        Sign-Up</button>
+                    <button class=" btn btn-outline-primary" id="btn1" data-bs-toggle="modal"
+                        data-bs-target="#loginModal">
+                        Log-In</button>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <br>
+
+    <h1 class="h c1">__Booking Orders__</h1>
+    <!--form-->
+
+    <form class="row g-3 t h5">
+        <div class="col-md-12">
+            <label for="inputName" class="form-label">Name:</label>
+            <input type="text" class="form-control" id="inputName" required>
+        </div>
+        <div class="col-md-12">
+            <label for="inputAddress" class="form-label">Address:</label>
+            <input type="text" class="form-control" id="inputAddress" required>
+        </div>
+        <div class="col-12">
+            <label for="inputContact" class="form-label">Contact No:</label>
+            <input type="number" class="form-control" id="inputContact" required>
+        </div>
+        <div class="col-md-12">
+            <label for="inputEmail4" class="form-label">Email</label>
+            <input type="email" class="form-control" id="inputEmail4" required>
+        </div>
+        <div class="col-md-12">
+            <label for="inputDate" class="form-label">Date:</label>
+            <input type="date" class="form-control" id="inputDate" required>
+        </div>
+        <div class="col-md-4">
+            <label for="inputEvent" class="form-label">Name Of Event:</label>
+            <select id="inputEvent" class="form-select">
+                <option selected>Choose...</option>
+                <option value="Office Meeting">Office Meeting</option><br>
+                <option value="Cultural Events">Cultural Events</option><br>
+                <option value="School Events">School Events</option><br>
+                <option value="Catering Services">Catering Services</option><br>
+                <option value="Tour Arrangements">Tour Arrangements</option><br>
+                <option value="Sports Events">Sports Events</option>
+                <option value="Wedding Events">Wedding Events</option>
+                <option value="Mehndi Event">Mehndi Event</option>
+                <option value="Barat Event">Barat Event</option>
+                <option value="Walima Event">Walima Event</option>
+                <option value="Bridal Shower">Bridal Shower</option>
+                <option value="Engagement">Engagement</option>
+                <option value="Birthday Events">Birthday Events</option>
+                <option value="Musically Events">Musically Events</option>
+            </select><br>
+        </div>
+    </form>
+    <h1 class="h c1">__BILLING & PAYMENT__</h1>
+    <!--form-->
+    <div>
+        <form class="row g-3 t h5 ">
+            <div class="col-md-12">
+                <label for="inputName" class="form-label">Account Username:</label>
+                <input type="text" class="form-control" id="inputName" placeholder="Enter Username" required>
+            </div>
+            <div class="col-md-12">
+                <label for="inputBranch" class="form-label">Branch:</label>
+                <input type="text" class="form-control" id="inputBranch" placeholder="Enter Branch" required>
+            </div>
+            <div class="col-12">
+                <label for="inputAccount" class="form-label">Account No:</label>
+                <input type="number" class="form-control" id="inputAccount" placeholder="Enter Account No" required>
+            </div>
+            <div class="col-md-4">
+                <label for="inputBank" class="form-label">Select Bank:</label>
+                <select id="inputBank" class="form-select">
+                    <option selected>Choose...</option>
+                    <option value="Bank">None</option>
+                    <option value="JazzCash">JazzCash</option>
+                    <option value="EasyPaisa">EasyPaisa</option>
+                    <option value="Habib Bank Ltd">Habib Bank Ltd</option>
+                    <option value="United Bank Ltd">United Bank Ltd</option>
+                    <option value="Meezan Bank Ltd">Meezan Bank Ltd</option>
+                    <option value="Askari Bank Ltd">Askari Bank Ltd</option>
+                    <option value="Bank Alfalah Ltd">Bank Alfalah Ltd</option>
+                    <option value="Faisal Bank Ltd">Faisal Bank Ltd</option>
+                    <option value="Dubai Islamic Bank Ltd">Dubai Islamic Bank Ltd</option>
+                    <option value="BOP Ltd">BOP Ltd</option>
+                    <option value="NBP Ltd">NBP Ltd</option>
+                    <option value="MCB Ltd">MCB Ltd</option>
+                </select>
+            </div>
+        </form>
+        <div class="container-fluid my-4">
+            <div class="card text-center c">
+                <div class="card-body Background">
+                    <button type="button" onclick="myfunction()" class=" btn btn-outline-light" data-bs-toggle="modal"
+                        data-bs-target="#smModal">Confirm</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Log-In To H-H-M-F</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp" required>
+                            <div id="emailHelp" class="form-text">We'll not share your email with anyone else.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1" required>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1" required>
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Log-In</button>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Login Modal End-->
+    <!--Sign up Modal-->
+    <div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="signupModalLabel">Get an H-H-M-F Account</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputFName" class="form-label">First Name</label>
+                            <input type="text" class="form-control" id="exampleInputFName" aria-describedby="FName">
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputLName" class="form-label">Last Name</label>
+                            <input type="text" class="form-control" id="exampleInputLName" aria-describedby="LName"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputDOB" class="form-label">Date Of Birth</label>
+                            <input type="date" class="form-control" id="exampleInputDOB" aria-describedby="DOB"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputG" class="form-label">Gender</label><br>
+                            <input type="radio" name="gender" value="male" required> Male<br>
+                            <input type="radio" name="gender" value="female" required> Female<br>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="cexampleInputPassword1" class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control" id="cexampleInputPassword1" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Create Account</button>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <section id="footer">
+        <div class="container">
+            <div class="row text-center text-xs-center text-sm-left text-md-left ">
+                <div class="col-xs-12 col-sm-4 col-md-4">
+                    <h5 style=" color: rgb(171, 25, 100)">H-H-M-F Company</h5>
+                    <ul class="list-unstyled quick-links">
+                        <li><a href="Index.html"><i class="fa fa-angle-double-right"></i>Home</a></li>
+                        <li><a href="Projects.html"><i class="fa fa-angle-double-right"></i>Projects</a></li>
+                        <li><a href="About.html"><i class="fa fa-angle-double-right"></i>About</a></li>
+                        <li><a href="Contact.html"><i class="fa fa-angle-double-right"></i>Contact Us</a></li>
+                        <li><a href="Bookingorder.html"><i class="fa fa-angle-double-right"></i>Booking Order</a></li>
+                        <li><a href="Budgetcalculations.html"><i class="fa fa-angle-double-right"></i>Budget
+                                Calculations</a></li>
+                    </ul>
+                </div>
+                <div class="col-xs-12 col-sm-4 col-md-4">
+                    <h5 style=" color: rgb(171, 25, 100)">H-H-M-F Company</h5>
+                    <ul class="list-unstyled quick-links">
+                        <li><a href="#"><i class="fa fa-angle-double-right"></i>Small Business</a></li>
+                        <li><a href="#"><i class="fa fa-angle-double-right"></i>Privacy Programs</a></li>
+                        <li><a href="#"><i class="fa fa-angle-double-right"></i>Budget And Performance
+                            </a></li>
+
+                    </ul>
+                </div>
+                <div class="col-xs-12 col-sm-4 col-md-4">
+                    <h5 style=" color: rgb(171, 25, 100)">H-H-M-F Company</h5>
+                    <ul class="list-unstyled quick-links">
+                        <li><a href="https://www.facebook.com/"><i class="fa fa-angle-double-right"></i>Facebook</a>
+                        </li>
+                        <li><a href="https://www.twitter.com/"><i class="fa fa-angle-double-right"></i>Twitter</a></li>
+                        <li><a href="https://www.google.com/"><i class="fa fa-angle-double-right"></i>Google</a></li>
+                        <li><a href="https://www.instagram.com/" title="Design and developed by"><i
+                                    class="fa fa-angle-double-right"></i>Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-xs-12 col-sm-12 col-md-12 mt-2 mt-sm-5">
+                    <ul class="list-unstyled list-inline social text-center">
+                        <li class="list-inline-item"><a href="https://www.facebook.com/"><i
+                                    class="fa fa-facebook"></i></a></li>
+                        <li class="list-inline-item"><a href="https://www.twitter.com/"><i
+                                    class="fa fa-twitter"></i></a></li>
+                        <li class="list-inline-item"><a href="https://www.instagram.com/"><i
+                                    class="fa fa-instagram"></i></a></li>
+                        <li class="list-inline-item"><a href="https://www.google.com/"><i
+                                    class="fa fa-google-plus"></i></a></li>
+                    </ul>
+                </div>
+                <hr>
+            </div>
+            <div class="row">
+                <div class="col-xs-12 col-sm-12 col-md-12 mt-2 mt-sm-2 text-center text-white">
+                    <p>Office of H-H-M-F's Event Management Building Near Canal Road, Faisalabad Punjab,Pakistan</p>
+                    <p class="h6">copyright © 2022 Developed By H-H-M-F Developers</p>
+                </div>
+                <hr>
+            </div>
+        </div>
+    </section>
+    <!-- ./Footer -->
+</body>
+
+</html>
